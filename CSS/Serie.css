@@ -1,19 +1,68 @@
 body{
-    background-color: #E0E1DD;
-    color: black;
+    margin: 0;
+    padding: 0;
+    background-image: 
+    linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)),url(../IMG/Aang\ fondo.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;    
+    font-family: noto sans;
     font-size: larger;
-    margin: 0%;
+    color: #000000;
 }
-.texto-abajo{
-   clear: both
+.texto-p{
+    width: 100%;
+    font-size: larger;
+    line-height: 1.4;
+    text-align: justify;
+    margin-top: 3%;
+
 }
-main{
+.sub{
+    width: 100%;
+    font-size: xx-large;
+
+}
+.Imagen{
+    float: right;
+    width: 30%;
+    margin-left: 25px;
+    margin-bottom: 15px;
+}
+.sub-texto{
+    max-width: 1200px;
+    margin: 0 auto 30px auto;
+    padding-top: 55px;
+    text-align: center;
+    font-weight: 520;
     font-size: x-large;
+    padding-bottom: 10%;
 }
-.color{
-    color: #00B4D8;
+.marco{
+    width: 60%;
+    margin-left: 3%;
+    margin-bottom: 30px;
+    padding: 8px 15px;
+    border: 50px solid transparent;
+    border-image-source: url(../Lineas/Linea.png);
+    border-image-slice: 110;
+    border-image-repeat: stretch;
 }
-h2{
-    color: #1B263B;
-    font-size: xxx-large;
+.columna{
+    clear: both;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 20px 3%;
+}
+.libro{
+    width: 33%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.libro img{
+    width: 40%;
+    height: 400px;
+    object-fit: cover;
 }
