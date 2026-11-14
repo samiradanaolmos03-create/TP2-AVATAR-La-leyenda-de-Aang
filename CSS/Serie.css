@@ -1,0 +1,19 @@
+body{
+    background-color: #E0E1DD;
+    color: black;
+    font-size: larger;
+    margin: 0%;
+}
+.texto-abajo{
+   clear: both
+}
+main{
+    font-size: x-large;
+}
+.color{
+    color: #00B4D8;
+}
+h2{
+    color: #1B263B;
+    font-size: xxx-large;
+}

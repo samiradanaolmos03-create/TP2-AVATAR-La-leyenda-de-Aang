@@ -1,0 +1,20 @@
+body{
+ background-color:#F9EFE3;
+ color: black; 
+ 
+}
+h1{
+    color: #6E1700;
+    padding-bottom: 5%;
+    padding-top: 5%;
+    font-size: xxx-large;
+    text-align: center;
+}
+h2{
+    font-size: xx-large;
+    color: #6E1700;
+}
+.color{
+    font-size: x-large;
+    color: #8B9784;
+}
