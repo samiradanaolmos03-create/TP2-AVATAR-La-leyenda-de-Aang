@@ -1,0 +1,81 @@
+body{
+    background-image: 
+    linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)),url(../IMG/Fondo.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.contenedor-404{
+    min-height: calc(100vh - 80px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 5%;
+    box-sizing: border-box;
+}
+.columna-texto{
+    flex: 1.3;
+    text-align: left;
+}
+.texto-h1{
+    font-family: Cinzel;
+    line-height: 1.15;
+    font-size: xxx-large;
+    color: #7c2d12;
+    margin: 0 0 12px 0;
+    font-weight: 600;
+}
+.texto-p{
+    font-size: large;
+    line-height: 1.5;
+    color: #2c2823;
+    margin: 0 0 14px 0;
+    max-width: 480px;
+}
+
+.bloque-404{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    max-width: 1100px;
+    width: 100%;
+}
+.columna-gif{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+.gif-404{
+    width: 400px;
+    height: 280px;
+    object-fit: cover;
+    border: 4px solid #5c4d32;
+    background-color: #ffffff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+.boton-inicio{
+display: inline-block;
+white-space: nowrap;
+padding: 12px 32px;
+background-color: #2f5253;
+color: #f4eedc;
+text-decoration: none;
+font-family: Marcellus SC;
+font-size: medium;
+border: 2px solid #a6894b;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3)
+}
+.marco-nube{
+width: 240px;
+height: auto;
+display: block;
+margin: 0 0 20px 0;
+}
+.marco-recto{
+    width: 220px;
+    height: auto;
+    display: block;
+    margin: 18px 0 24px 0;
+}
