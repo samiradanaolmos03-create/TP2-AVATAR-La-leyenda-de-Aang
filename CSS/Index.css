@@ -1,0 +1,97 @@
+body{
+    background-image: url(../IMG/Fondos/Fondo-aire.jpg);
+    background-size: cover;
+    background-position: center;
+    font-family: Noto sans-serif;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.banner{
+width: 100%;
+height: auto;
+display: block;
+object-fit: cover;
+}
+.contenido{
+display: flex;
+flex-wrap: wrap;
+gap: 30px;
+align-items: center;
+justify-content: space-between;
+padding: 40px;
+position: relative;
+overflow: hidden;
+}
+.contenido::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 75%;
+    height: 115%;
+    background-image: url(../IMG/Random/chicos-3.png);
+    background-size: contain;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    opacity:40%;
+    mix-blend-mode: multiply;
+    
+}
+.columna-texto{
+    flex: 1.6;
+    min-width: 300px;
+}
+.título{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+.titulo-h1{
+    font-size: xxx-large;
+    color: #2b1d0c;
+    text-align: center;
+    padding-top: 15px;
+}
+.icon{
+    width: 80px;
+    height: auto;
+}
+.icon-2{
+    width: 80px;
+    height: auto;
+    transform: scaleX(-1);
+}
+.columna-p{
+    font-size: 25px;
+    line-height: 1.5;
+    color: #3b2510;
+    margin-bottom: 15px;
+    text-align: justify;
+    font-weight: 520;
+}
+.img-cartel{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+.marco{
+    border: 10px solid #5e3012;
+    background-color: #fff;
+    padding: 8px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3); 
+    position: relative;
+    z-index: 1;
+}
+.img{
+    width: 100%;
+    height: auto;
+    display: block;
+    position: relative;
+    z-index: 1;
+}
