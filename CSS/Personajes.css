@@ -1,5 +1,4 @@
 main{
-background-color: #CAF0F8;
 color:black;
 }
 h1{
@@ -12,4 +11,81 @@ h1{
     font-size: medium;
     color:#415A77 ;
     }
+body{
+    margin: 0;
+    padding: 0;
+    background-image: 
+    linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)),url(../IMG/mapa.webp);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.texto-pergamino{
+    display: block;
+    width: fit-content;
+    margin: 30px auto 10px auto;
+    padding: 15px 85px 38px 85px;
+    background-image: url(../IMG/Pergamino.jpg);
+    background-size: 100% 100% ;
+    text-align: center;
+    font-size: large;
+}
+.pergamino{
+    width: 88%;
+    max-width: 2000px;
+    margin: 40px auto;
+    padding: 35px 20px;
+    background-image: url(../IMG/textura\ 2.jpg);
+    background-color: beige;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    border-radius: 4px;
+}
+.fila-personajes{
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    margin-bottom: 50px;
+}
+.personaje{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.personajes h2{
+    font-size: larger;
+    margin: 0 0 8px 0;
+    text-align: center;
 
+}
+.personaje img{
+    width: 40%;
+    height: 400px;
+    object-fit: cover;
+}
+.voces{
+    font-size: medium;
+    font-weight: bold;
+    text-align: center;
+    min-height: 45px;
+}
+.retrato{
+    width: 190px;
+    height: 190px;
+    object-fit: contain;
+    object-position: top;
+    box-sizing: border-box;
+    border: 2px solid #5c4d32;
+    background-color: #ffffff;
+    margin-bottom: 15px;
+}
+.bio{
+    width: 85%;
+    font-weight: 300;
+    font-size: large;
+    line-height: 1.45;
+    text-align: justify;
+    margin: 0;
+}
