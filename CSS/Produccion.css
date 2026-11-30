@@ -1,42 +1,79 @@
+.hero{
+    width: 100%;
+    background: url(../IMG/Fondos/Aang\ fondo\ \(2\).jpg) center/ cover no-repeat;
+    min-height: 360px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: flex-start;
+}
 .produccion{
     background: #6b84b3 url(../IMG/Fondos/Fondo-agua.jpg);
     background-position: center;
     background-size: cover;
-    padding: 50px 0;
+    padding: 50px 4%;
     color: #111827;
     overflow-x: hidden;
-}
-.textura-fondo{
-    background: url(../IMG/Fondos/pergamino\ agua.png);
-    background-size: 100% 100%;
-    background-position: center;
-    padding: 70px 8%;
-    margin-bottom: 50px; 
-}
-.texto-pergamino{
-    padding: 85px 8% 75px 9%;
-}
-.seccion-azul{
-    padding: 40px 0 ;
-    margin-bottom: 50px;
-    color: #ffffff;
+    box-sizing: border-box;
 }
 .titulo{
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-bottom: 45px;
+    text-align: center;
+    margin-bottom: 18px;
+    color: #ffffff;
+}
+.produccion-h2{
+    font-size: xx-large;
+    font-weight: 400;
+    margin-bottom: 8px;
+    color: #ffffff;
+    text-align: center;
+}
+.produccion-p{
+    font-size: larger;
+    line-height: 1.45;
+    margin-bottom: 32px;
+    color: #ffffff;
+    text-align: center;
+}
+.textura-fondo{
+    background: url(../IMG/Fondos/pergamino\ agua.png);
+    background-size: 100% 100%;
+    background-position: center;
+    min-height: 520px;
+    padding: 85px 6% 90px;
+    margin-bottom: 44px; 
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.fila{
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 36px;
+    align-items: center;
+}
+.fila-libros{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 36px;
+    padding: 12px 4% 0;
+    align-items: start;
+}
+.texto-pergamino{
+    width: 100%;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 0 2%;
+    min-width: 0;
+    max-width: none;
 }
 .sub-titulo{
     font-size: xx-large;
     font-weight: 600;
     margin: 0 0 16px;
-}
-.texto-centro{
-    text-align: center;
-    font-size: large;
-    font-weight: bold;
-    margin: 20px 0 15px;
 }
 .texto{
     font-size: x-large;
@@ -44,35 +81,137 @@
     margin-bottom: 14px;
     text-align: left;
 }
+.columna-D{
+    width: 100;
+    min-width: 0;
+    box-sizing: border-box;
+}
 .img-personajes{
     width: 100%;
     height: auto;
     display: block;
-    margin-top: 0;
 }
-.naciones-img{
-    width: 52px;
-    max-width: 100%;
-    height: auto;
-    margin: 0 auto;
-    display: block;
+.texto-centro{
+    text-align: center;
+    font-size: large;
+    font-weight: bold;
+    margin: 16px 0 12px;
+}
+.grilla-naciones{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr) ;
+    align-items: center;
+    min-width: 0;
+
 }
 .naciones-p{
     font-size: medium;
     font-weight: bold;
     line-height: 1.25;
     text-align: center;
+    min-height: 2.5em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     margin: 0 0 8px;
 }
-.columna-D{
+.naciones-img{
+    width: 150px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+}
+.fila-mundo{
+    display: grid;
+    grid-template-columns: 0.85fr 1.6fr 0.42fr;
+    gap: 0px;
+    align-items: start;
+    margin-bottom: 44px;
+}
+.cartel-mundo-caja{
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+}
+.cartel-mundo-img{
+    width: 100%;
+    height: 100%;
+    max-height: 580px;
+    object-fit: contain;
+    display: block;
+}
+.fila-lateral{
+    margin-bottom: 0;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 56px 7%;
+}
+.elementos-costado{
+    width: 100%;
+    max-height: 680px;
+    height: auto;
+    max-width: 210px;
+    object-fit: contain;
+    align-self: center;
+    justify-self: end;
+    display: block;
+    mix-blend-mode: multiply;
+    opacity: 60%;
+}
+.elementos-lateral-img{
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+    display: block;
+}
+.simbolo-vertical-caja,
+.simbolo-vertical-img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.seccion-azul{
+    padding: 28px 2% ;
+    margin-bottom: 44px;
+    color: #ffffff;
+}
+.seccion-azul .titulo{
+    color: #ffffff;
+    margin-bottom: 28px;
+}
+.gif-caja{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.gif-img{
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    display: block;
+}
+.artes-pergamino{
+    min-height: 0;
+    padding: 32px 5%;
+    max-width: none;
+}
+.fila-artes{
+    display: grid;
+    grid-template-columns: 1.32fr 0.88fr;
+    gap: 100px;
+    align-items: center;
+}
+.artes-img-caja{
     width: 100%;
     min-width: 0;
 }
-.fila{
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 45px;
-    align-items: start;
+.artes-img{
+    width: 70%;
+    height: auto;
+    display: block;
 }
 .fila-invertida{
     display: grid;
@@ -80,20 +219,7 @@
     gap: 45px;
     align-items: start;
 }
-.fila-lateral{
-    display: grid;
-    grid-template-columns:minmax(0, 1fr) 75px;
-    gap: 20px;
-    align-items: start;
-}
-.grilla-naciones{
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 10px;
-    text-align: center;
-    align-items: start;
-    width: 100%;
-}
+
 .columna-artes{
     display: flex;
     flex-direction: column;
@@ -106,9 +232,30 @@
     margin: 50px 0;
 }
 .musica{
-    width: 100%;
-    height: 352px;
-    border: none;
-    border-radius: 15px;
-    margin-top: 20px ;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 16px;
+    padding: 24px;
+    border-radius: 12px;
+    background: rgba(15, 23, 42, 0.35);
+}
+.musica-enlaces{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+.boton-musica{
+    display: inline-block;
+    padding: 21px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    color: #ffffff;
+}
+.boton-youtube{
+    background-color: #491c1c;
+}
+.boton-spotify{
+    background-color: #132e1d;
 }

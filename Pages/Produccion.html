@@ -34,9 +34,11 @@
         </nav> 
     </header>
     <main class="produccion">
-                 <h1 class="titulo">Producción de Avatar</h1>
-                 <h2>Así se creó un mundo de cuatro elementos.</h2>
-                 <p>Arte, cultura, movimiento y narrativa se unieron para dar vida a una de las series animadas más influyentes de la historia</p>
+    <div class="hero">
+        <h1 class="titulo">Producción de Avatar</h1>
+        <h2 class="produccion-h2">Así se creó un mundo de cuatro elementos.</h2>
+        <p class="produccion-p">Arte, cultura, movimiento y narrativa se unieron para dar vida a una de las series animadas más influyentes de la historia</p>
+    </div>
             <section class="textura-fondo">
                 <div class="fila">
                     <div class="texto-pergamino">
@@ -68,20 +70,18 @@
                     </div>
                 </div>
             </section>
-            <section class="fila-invertida">
-                <div>
-                    <img src="../IMG/Random/Elementos-cartel.jpg" alt="Poster de las naciones">
+            <section class="fila-mundo">
+                <div class="cartel-mundo-caja">
+                    <img src="../IMG/Random/Elementos-cartel.jpg" alt="Poster de las naciones" class="cartel-mundo-img">
                 </div>
                 <div class="textura-fondo fila-lateral">
-                    <div>
+                    <div class="texto-pergamino">
                         <h2 class="sub-titulo">El desarrollo del mundo</h2>
                         <p class="texto">Uno de los trabajos más importantes durante la producción fue la creación del universo en el que transcurre la historia. Los creadores imaginaron un mundo dividido en cuatro grandes culturas: las Tribus Agua, el Reino Tierra, la Nación del Fuego y los Nómadas Aire. Cada una debía tener una identidad visual, arquitectónica y cultural diferente. Esto puede observarse en la arquitectura de las ciudades, la vestimenta de los  personajes, las armas, los paisajes y, especialmente, en los estilos de combate utilizados para controlar cada elemento.</p>
                         <p class="texto">El mundo también incluye una dimensión espiritual habitada por diferentes criaturas y entidades. Esto permitió que la serie combinara elementos de fantasía con conflictos políticos y sociales.</p>
                     </div>
-                    <div>
-                        <img src="../IMG/Random/elementos-vertical.png" alt="Elementos">
-                    </div>
                 </div>
+                <img src="../IMG/Random/elementos-vertical.png" alt="Elementos" class="elementos-costado">
             </section>
             <section class="seccion-azul">
                 <h2 class="titulo">Guion y construcción de la historia</h2>
@@ -94,18 +94,18 @@
                     </div>
                 </div>
             </section>
-            <section class="textura-fondo">
+            <section class="textura-fondo artes-pergamino">
                 <div class="fila">
-                    <div>
+                    <div class="texto-pergamino">
                         <h2 class="sub-titulo">Inspiración en las artes marciales</h2>
-                        <div class="texto">
-                          <p>Una de las características más particulares de la producción fue la incorporación de diferentes estilos de artes marciales.</p>
-                        <p>El equipo trabajó con especialistas en artes marciales para desarrollar los movimientos utilizados por los personajes. Por ejemplo, el Tai Chi sirvió como una de las principales referencias para el control del agua, mientras que otros estilos fueron utilizados como inspiración para representar la tierra, el fuego y el aire.</p>
-                        <p>Esto hizo que las peleas tuvieran una identidad propia. Los personajes no simplemente lanzan elementos, sino que realizan movimientos corporales específicos que determinan cómo se manifiesta cada técnica.</p>
-                        <p>La idea también ayudó a reforzar la personalidad de los personajes: algunos estilos son más defensivos, otros más agresivos y otros están relacionados con la movilidad y la evasión.</p>  
-                        </div>
-                        <img src="../IMG/Random/elementos-horizontal.png" width="100%" alt="Elementos">
-                    </div>  
+                        <p class="texto">Una de las características más particulares de la producción fue la incorporación de diferentes estilos de artes marciales.</p>
+                        <p class="texto">El equipo trabajó con especialistas en artes marciales para desarrollar los movimientos utilizados por los personajes. Por ejemplo, el Tai Chi sirvió como una de las principales referencias para el control del agua, mientras que otros estilos fueron utilizados como inspiración para representar la tierra, el fuego y el aire.</p>
+                        <p class="texto">Esto hizo que las peleas tuvieran una identidad propia. Los personajes no simplemente lanzan elementos, sino que realizan movimientos corporales específicos que determinan cómo se manifiesta cada técnica.</p>
+                        <p class="texto">La idea también ayudó a reforzar la personalidad de los personajes: algunos estilos son más defensivos, otros más agresivos y otros están relacionados con la movilidad y la evasión.</p>  
+                    </div>
+                    <div class="artes-img-caja">
+                        <img src="../IMG/Random/elementos-horizontal.png" alt="Elementos" class="artes-img"> 
+                    </div> 
                 </div>
             </section>
             <section class="seccion-azul">
@@ -146,11 +146,14 @@
                         <h2 class="sub-titulo">La música</h2>
                         <p class="texto">La música cumple un papel importante en la construcción del mundo de Avatar. La banda sonora fue compuesta por Jeremy Zuckerman, junto con la participación de Benjamin Wynn en el desarrollo del sonido. La música combina diferentes instrumentos y sonoridades para acompañar las culturas y situaciones que aparecen en la historia. El objetivo no era simplemente acompañar las escenas, sino ayudar a crear una identidad sonora propia para el universo. Las escenas de acción, los momentos espirituales y las situaciones emocionales utilizan diferentes recursos musicales para marcar el tono de cada momento.</p>
                     </div>
-                    <div>
-                      <iframe class="musica" src="https://www.youtube.com/embed/videoseries?list=PLd9BR1LO-Fe4" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-                    </div>
+                    <div class="musica">
+                        <p class="texto">Escucha la banda sonora de Avatar en tu plataforma favorita:</p>
+                        <div class="musica-enlaces">
+                            <a href="https://www.youtube.com/playlist?list=PLd9BR1LO-Fe4" class="boton-musica boton-youtube" >Escuchar playlist en Youtube</a>
+                            <a href="https://open.spotify.com/playlist/1UXHLXf0GmSqjIgm4VTZpw?si=xeWzLgyERGmaviK98kEfFQ" class="boton-musica boton-spotify">Escuchar playlist en Spotify</a>
+                        </div>
+                    </div>  
                 </div>
-
             </section>
     </main>
     <footer>
