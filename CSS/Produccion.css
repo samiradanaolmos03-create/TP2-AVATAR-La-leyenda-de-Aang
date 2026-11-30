@@ -1,3 +1,114 @@
-body{
-    background-image: url(../IMG/Fondos/Fondo-fuego.jpg);
+.produccion{
+    background: #6b84b3 url(../IMG/Fondos/Fondo-agua.jpg);
+    background-position: center;
+    background-size: cover;
+    padding: 50px 0;
+    color: #111827;
+    overflow-x: hidden;
+}
+.textura-fondo{
+    background: url(../IMG/Fondos/pergamino\ agua.png);
+    background-size: 100% 100%;
+    background-position: center;
+    padding: 70px 8%;
+    margin-bottom: 50px; 
+}
+.texto-pergamino{
+    padding: 85px 8% 75px 9%;
+}
+.seccion-azul{
+    padding: 40px 0 ;
+    margin-bottom: 50px;
+    color: #ffffff;
+}
+.titulo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 45px;
+}
+.sub-titulo{
+    font-size: xx-large;
+    font-weight: 600;
+    margin: 0 0 16px;
+}
+.texto-centro{
+    text-align: center;
+    font-size: large;
+    font-weight: bold;
+    margin: 20px 0 15px;
+}
+.texto{
+    font-size: x-large;
+    line-height: 1.55;
+    margin-bottom: 14px;
+    text-align: left;
+}
+.img-personajes{
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 0;
+}
+.naciones-img{
+    width: 52px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+}
+.naciones-p{
+    font-size: medium;
+    font-weight: bold;
+    line-height: 1.25;
+    text-align: center;
+    margin: 0 0 8px;
+}
+.columna-D{
+    width: 100%;
+    min-width: 0;
+}
+.fila{
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 45px;
+    align-items: start;
+}
+.fila-invertida{
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr) ; 
+    gap: 45px;
+    align-items: start;
+}
+.fila-lateral{
+    display: grid;
+    grid-template-columns:minmax(0, 1fr) 75px;
+    gap: 20px;
+    align-items: start;
+}
+.grilla-naciones{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    text-align: center;
+    align-items: start;
+    width: 100%;
+}
+.columna-artes{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.linea-separadora{
+    border: none;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.6);
+    margin: 50px 0;
+}
+.musica{
+    width: 100%;
+    height: 352px;
+    border: none;
+    border-radius: 15px;
+    margin-top: 20px ;
 }

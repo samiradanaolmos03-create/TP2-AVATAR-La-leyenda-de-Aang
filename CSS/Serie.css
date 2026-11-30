@@ -2,10 +2,10 @@ body{
     margin: 0;
     padding: 0;
     background-image: 
-    linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)),url(../IMG/Aang\ fondo.jpg);
+    linear-gradient(rgba(255,255,255,0.3), rgba(255,255,255,0.3)),url(../IMG/Fondos/Fondo-tierra.jpg);
     background-size: cover;
     background-position: center;
-    background-attachment: fixed;    
+  
     font-family: noto sans;
     font-size: larger;
     color: #000000;
@@ -44,7 +44,8 @@ body{
     margin-bottom: 30px;
     padding: 8px 15px;
     border: 50px solid transparent;
-    border-image-source: url(../Lineas/Linea.png);
+    border-image-source: url(../IMG/Lineas/Linea.png);
+    background-color: antiquewhite;
     border-image-slice: 110;
     border-image-repeat: stretch;
 }

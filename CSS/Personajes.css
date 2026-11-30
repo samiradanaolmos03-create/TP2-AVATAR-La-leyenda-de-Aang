@@ -15,7 +15,7 @@ body{
     margin: 0;
     padding: 0;
     background-image: 
-    linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)),url(../IMG/mapa.webp);
+    linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)),url(../IMG/Fondos/mapa.webp);
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -25,7 +25,7 @@ body{
     width: fit-content;
     margin: 30px auto 10px auto;
     padding: 15px 85px 38px 85px;
-    background-image: url(../IMG/Pergamino.jpg);
+    background-image: url(../IMG/Fondos/Pergamino.jpg);
     background-size: 100% 100% ;
     text-align: center;
     font-size: large;
@@ -35,7 +35,7 @@ body{
     max-width: 2000px;
     margin: 40px auto;
     padding: 35px 20px;
-    background-image: url(../IMG/textura\ 2.jpg);
+    background-image: url(../IMG/Fondos/);
     background-color: beige;
     background-size: cover;
     background-position: center;
