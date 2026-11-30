@@ -32,25 +32,72 @@
         </nav> 
     </header>
     <main>
-        <div class="centro">
-            <h2>Canal Oficial de YouTube:</h2>
-        <a href="https://www.youtube.com/@avatarthelastairbender">@avatarthelastairbender</a>
-    </div>
-    <article>
-        <div class="texto-de">
-        <h2 class="separación">Dónde ver la Serie Oficialmente</h2>
-        <p>Si quieres volver a disfrutar de los 61 episodios de las tres temporadas, la serie animada se encuentra disponible en las siguientes plataformas de streaming:</p>
-        <ul>
-            <li >Netflix: Serie completa con doblaje original y subtítulos.</li>
-            <li>Paramount+: Plataforma oficial del grupo Paramount / Nickelodeon.</li>
-            <li>Pluto TV: Transmisión en vivo y bajo demanda en canales seleccionados.</li>
-        </ul>
-    </div>
-    </article>
-    <div class="separación">
-        <p class="centro">Portal no oficial dedicado a la preservación y difusión de la serie animada Avatar: La leyenda de Aang. Creado con fines educativos y de entretenimiento</p>
-        <p class="centro" >Desarrollado por Dana Olmos — Maquetación Web 2026.</p></div>
-
+        <section class="bloque-streaming">
+            <div class="grilla-stream">
+                <div class="youtube">
+                    <p class="etiqueta-canal">Canal Oficial de YouTube:</p>
+                    <p class="usuario-canal">@avatarthelastairbender</p>
+                    <a href="https://www.youtube.com/@avatarthelastairbender" class="boton-turquesa"> Visitar el canal</a>
+                </div>
+                <div class="donde-ver">
+                    <h2 class="donde-ver">Dónde ver la Serie Oficialmente</h2>
+                    <p class="intro">Si quieres volver a disfrutar de los 61 episodios de las tres tempo radas, la serie animada se encuentra disponible en las siguientes plataformas de streaming:</p>
+                    <ul class="plataformas">
+                        <li class="plataforma-items">
+                            <img src="../IMG/Icons/Netflix.png" alt="Logo Netflix" class="logos">
+                            <p>Netflix: Serie completa con doblaje original y subtítulos.</p>
+                        </li>
+                        <li class="plataforma-items">
+                            <img src="../IMG/Icons/Paramont.png" alt="Logo Paramount" class="logos">
+                            <p>Paramount+: Plataforma oficial del grupo Paramount / Nickelodeon.</p>
+                        </li>
+                        <li class="plataforma-items">
+                            <img src="../IMG/Icons/PlutoTV.svg" alt="Logo PlutoTV" class="logos">
+                            <p>Pluto TV: Transmisión en vivo y bajo demanda en canales seleccionados.</p>
+                        </li>
+                    </ul>
+                    <p class="nota-region">La disponibilidad puede variar según la región.</p>
+                </div>
+            </div>
+        </section>
+        <section class="bloque-contacto">
+            <div class="grilla-contacto">
+                <div class="contacto-texto">
+                    <h2 class="contacto-h2">¿Algo que quieras compartir?</h2>
+                    <p class="contacto-p">Una pregunta, un recuerdo favorito o una idea para la comunidad, este espacio es para vos.</p>
+                </div>
+                <div class="contacto-card">
+                    <span class="contacto-etiqueta">Contacto</span>
+                    <form action="#" method="post" class="formulario-contacto">
+                        <div class="fila-doble">
+                            <div class="campo">
+                                <label for="nombre">Nombre <span class="asterisco">*</span></label>
+                                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                            </div>
+                        </div>
+                            <div class="campo">
+                                <label for="apellido">Apellido <span class="asterisco">*</span></label>
+                                <input type="text" id="apellido" name="apellido" placeholder="Tu apellido" required>
+                            </div>
+                            <div class="campo">
+                                <label for="email">Correo electrónico <span class="asterisco">*</span></label>
+                                <input type="text" id="email" name="email" placeholder="nombre@ejemplo.com" required>
+                            </div>
+                            <div class="campo">
+                                <label for="mensaje">Mensaje</label>
+                                <textarea name="mensaje" id="mensaje" rows="5" maxlength="1200" placeholder="Escribe aquí tu mensaje..."></textarea>
+                                <span class="contador-caracteres">0/1200</span>
+                        </div>                        
+                        <button type="submit" class="boton-turquesa boton-enviar">Enviar mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+            <footer class="footer-contacto">
+                <p>Portal no oficial dedicado a la preserveración y difusión de la serie animada Avatar: La leyenda de Aang. Creado con fines educativos y de entretenimiento.</p>
+                <p class="footer-autor">Desarrollado por Dana Olmos - Maquetación 2026</p>
+            </footer>
+        
     </main>
 </body>
 </html>
