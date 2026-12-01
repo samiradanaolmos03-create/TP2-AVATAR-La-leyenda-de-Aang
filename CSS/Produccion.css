@@ -2,7 +2,7 @@
     position: relative;
     width: 100%;
     min-height: 950px;
-    background: url(../IMG/Fondos/Aang\ fondo\ \(2\).jpg) center/ cover no-repeat;
+    background: url(../IMG/Fondos/Aang-pose.webp) center/ cover no-repeat;
     box-sizing: border-box;
     display: flex;
     align-items: flex-start;
@@ -156,6 +156,7 @@
 }
 .fila-lateral{
     flex: 1;
+    flex-direction: row;
     margin-bottom: 0;
     min-width: 0;
     display: flex;
