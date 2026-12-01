@@ -191,7 +191,7 @@ body{
 .item-curiosidades{
     font-size: larger;
     font-weight: 700;
-    margin-bottom: px;
+    margin-bottom: 0;
 }
 .texto-curiosidades{
     font-size: larger;
