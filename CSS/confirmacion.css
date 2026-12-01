@@ -1,0 +1,78 @@
+html,body{
+    height: 100%;
+    min-height: 100vh;
+    margin: 0;
+}
+.confirmacion-pantalla{
+    background-image: url(../IMG/Fondos/Appa-volando.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    width: 100%;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.confirmacion-tarjeta{
+    width: 100%;
+    max-width: 520px;
+    padding: 12px;
+    border-radius: 10px;
+    background: rgba(244, 241, 234, 0.86);
+    backdrop-filter: blur(3px);
+    box-shadow: 0 14px 36px rgba(20, 28, 36, 0.28);
+}
+.marco-interior{
+    position: relative;
+    padding: 44px 36px 40px;
+    border: 2px solid #9a9387;
+    border-radius: 6px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.marco-interior::before{
+    content: "";
+    position: absolute;
+    inset: 5px;
+    border: 1px solid rgba(154, 147, 135, 0.65);
+    border-radius: 4px;
+    pointer-events: none;
+}
+.titulo-confirmacion{
+    font-size: x-large;
+    font-weight: 500;
+    line-height: 1.18;
+    color: #16181a;
+}
+.mensaje-confirmacion{
+    max-width: 390px;
+    font-size: larger;
+    line-height: 1.55;
+    color: #26292c;
+}
+.boton{
+    position: relative;
+    z-index: 1;
+    display: inline-block;
+    margin-top: 8px;
+    padding: 12px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: large;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    color: #f4f1ea;
+    background-color: rgb(20, 97, 65);
+    box-shadow: 0 4px 12px rgba(24, 34, 44, 0.25) inset 0 0 0 1.5px rgba(244, 241, 234, 0.22);
+    transition: transform 0.2s ease, filter 0.2s ease, box-shadow 0.2s ease;
+}
+.boton:hover{
+    transform: translateY(-2px);
+    filter: brightness(1.07);
+    box-shadow: 0 7px 16px rgba(24, 34, 44, 0.32);
+}
