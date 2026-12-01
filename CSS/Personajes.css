@@ -89,3 +89,15 @@ body{
     text-align: justify;
     margin: 0;
 }
+.texto-suave{
+    opacity: 0;
+    transform: translateY(-12px);
+    pointer-events: none;
+    transition: opacity 0.35s ease, transform 0.35 ease;
+}
+.tarjeta-personajes:has(.img-personajes:hover) .texto-suave, .tarjeta-personajes:hover .texto-suave {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+} 
+ 
