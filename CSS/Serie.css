@@ -5,7 +5,6 @@ body{
     linear-gradient(rgba(255,255,255,0.3), rgba(255,255,255,0.3)),url(../IMG/Fondos/Fondo-tierra.jpg);
     background-size: cover;
     background-position: center;
-  
     font-family: noto sans;
     font-size: larger;
     color: #000000;
@@ -45,7 +44,6 @@ body{
     padding: 8px 15px;
     border: 50px solid transparent;
     border-image-source: url(../IMG/Lineas/Linea.png);
-    background-color: antiquewhite;
     border-image-slice: 110;
     border-image-repeat: stretch;
 }
@@ -61,9 +59,41 @@ body{
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    transition: transform 0.3s ease, box-sahdow 0.3s ease;
+    border-radius: 10px;
+    padding: 10px;
+}
+.libro:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.14);
 }
 .libro img{
+    margin-top: 10%;
     width: 40%;
     height: 400px;
     object-fit: cover;
+    transition: transform 0.35s ease;
+}
+.libro img:hover{
+    transform: scale(1.04);   
+}
+.emblema-elemento{
+    display: inline-block;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    cursor: pointer;
+}
+.emblema-elemento:hover {
+    transform: scale(1.12) rotate(6deg);
+    filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.25));
+}
+.overlay-roca{
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none;
+    z-index: 20;
+    opacity: 20%;
+    mix-blend-mode: screen;
 }
